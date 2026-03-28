@@ -1,0 +1,34 @@
+Here is a script designed for a 60-second YouTube Short. It utilizes the future-dated timestamp you provided as a central, "glitch-in-the-matrix" horror element.
+
+### Title: The Signal from May 18th
+
+**(0:00-0:05) [HOOK]**
+*Visual: A close-up of a grainy, flickering computer terminal. Text overlay: "THIS FILE SHOULD NOT EXIST."*
+**Narrator:** Most digital files have a birth date. But this one... has a death date.
+
+**(0:05-0:15)**
+*Visual: Rapid cuts of a dark, coniferous forest at night. A timestamp appears on screen: **1774320675.8521428**.*
+**Narrator:** On a private server in 2024, an audio file appeared out of thin air. The Unix timestamp? 1774320675. That translates to **May 18, 2026.** Two years into the future.
+
+**(0:15-0:30)**
+*Visual: A waveform moving slowly. The sound of heavy breathing and wind.*
+**Narrator:** The recording is 14 seconds long. It was captured by a remote fire-watch tower in the Pacific Northwest. In the audio, you hear a ranger named Elias... but Elias died in a brush fire three years ago.
+
+**(0:30-0:45)**
+*Visual: A static-filled photo of a man in a ranger uniform. The photo begins to distort.*
+**Narrator:** On the tape, Elias is whispering a list of names. The first three names were hikers who went missing last month. The fourth name? It’s the person watching this video right now.
+
+**(0:45-0:55)**
+*Visual: The screen goes black. Only the timestamp remains, glowing red.*
+**Narrator:** If time is linear, how did Elias record this two years from now? Or is May 18, 2026, the day the loop finally closes?
+
+**(0:55-1:00) [OUTRO]**
+*Visual: A quick flash of a dark figure standing in a doorway.*
+**Narrator:** Check your clocks. You’re running out of time.
+
+***
+
+### Production Tips for the Short:
+*   **Audio:** Use a "Low-Pass Filter" on the voiceover to make it sound like an old radio broadcast. Add subtle white noise and "thumping" sounds in the background.
+*   **Visuals:** Use high-contrast, desaturated footage. Use "Glitch" transitions between every cut to keep the energy high.
+*   **The Hook:** The "Fourth name is you" trope is a classic engagement bait for shorts, encouraging people to comment "Wait, what?" or tag friends.

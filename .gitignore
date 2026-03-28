@@ -1,0 +1,19 @@
+# Virtual environments
+ai_env/
+media_env/
+venv/
+env/
+
+# Media files
+*.mp4
+*.mp3
+*.png
+*.jpg
+*.jpeg
+
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
